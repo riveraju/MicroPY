@@ -1,0 +1,12 @@
+version: '3.8'
+
+services:
+  user-service:
+    build: .
+    container_name: user_service
+    ports:
+      - "8000:8000"
+    volumes:
+      - .:/app
+    # Si deseas modo de recarga automática al cambiar código descomenta la línea de abajo:
+    # command: uvicorn main:app --host 0.0.0.0 --port 8000 --reload
